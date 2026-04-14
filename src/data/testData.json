@@ -1,0 +1,55 @@
+{
+  "users": {
+    "validUser": {
+      "email": "test@example.com",
+      "password": "password123",
+      "firstName": "John",
+      "lastName": "Doe"
+    },
+    "invalidUser": {
+      "email": "invalid@example.com",
+      "password": "wrongpassword"
+    }
+  },
+  "products": {
+    "searchTerms": [
+      "laptop",
+      "phone",
+      "book",
+      "clothing"
+    ],
+    "categories": [
+      "Computers",
+      "Electronics",
+      "Apparel",
+      "Books"
+    ]
+  },
+  "checkout": {
+    "billingAddress": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "company": "Test Company",
+      "country": "United States",
+      "state": "California",
+      "city": "Los Angeles",
+      "address1": "123 Test Street",
+      "address2": "Apt 456",
+      "zipCode": "90001",
+      "phoneNumber": "555-123-4567"
+    },
+    "shippingAddress": {
+      "sameAsBilling": true
+    },
+    "payment": {
+      "method": "Credit Card",
+      "cardType": "Visa",
+      "cardholderName": "John Doe",
+      "cardNumber": "4111111111111111",
+      "expirationMonth": "12",
+      "expirationYear": "2025",
+      "cardCode": "123"
+    }
+  }
+}
