@@ -1,8 +1,4 @@
 import { test as baseTest } from '@playwright/test';
-import { HomePage } from '../pages/HomePage';
-import { LoginPage } from '../pages/LoginPage';
-import { ProductPage } from '../pages/ProductPage';
-import { CartPage } from '../pages/CartPage';
 import { DataReader } from './DataReader';
 import { Logger } from './Logger';
 import { config } from './Config';
@@ -31,9 +27,7 @@ export class GlobalHooks {
 
     try {
       // Test data is already loaded when module is imported
-      // Load CSV data for validation
-      const products = await DataReader.readCsv('./src/data/products.csv');
-      Logger.info(`✅ Product data loaded: ${products.length} products`);
+      Logger.info('✅ Global test data loaded: JSON');
 
       // Any other global setup (database connections, API clients, etc.)
       Logger.info('🎯 Global setup completed');
@@ -70,11 +64,11 @@ export class GlobalHooks {
     Logger.info('📋 Setting up test suite');
 
     // Suite-level configurations
-    test.setTimeout(config.timeout);
+    baseTest.setTimeout(config.timeout);
 
     // Configure test retries based on environment
     if (process.env.CI) {
-      test.describe.configure({ retries: 2 });
+      baseTest.describe.configure({ retries: 2 });
     }
   }
 
@@ -83,53 +77,6 @@ export class GlobalHooks {
    */
   static suiteTeardown(): void {
     Logger.info('📋 Test suite completed');
-  }
-
-  /**
-   * Setup before each test
-   * @param page - Playwright page object
-   * @returns Object with initialized page objects
-   */
-  static async beforeEachTest(page: any): Promise<{
-    homePage: HomePage;
-    loginPage: LoginPage;
-    productPage: ProductPage;
-    cartPage: CartPage;
-    testData: any;
-  }> {
-    Logger.info(`🎬 Starting test: ${test.info().title}`);
-
-    // Create page objects
-    const homePage = new HomePage(page);
-    const loginPage = new LoginPage(page);
-    const productPage = new ProductPage(page);
-    const cartPage = new CartPage(page);
-
-    try {
-      // Navigate to home page for each test
-      await homePage.navigate();
-      Logger.info('✅ Navigated to home page');
-
-      // Clear any existing session state
-      await page.context().clearCookies();
-      await page.evaluate(() => {
-        localStorage.clear();
-        sessionStorage.clear();
-      });
-      Logger.info('✅ Browser state cleared');
-
-      return {
-        homePage,
-        loginPage,
-        productPage,
-        cartPage,
-        testData: globalTestData
-      };
-
-    } catch (error) {
-      Logger.error(`❌ Test setup failed: ${error}`);
-      throw error;
-    }
   }
 
   /**
@@ -192,37 +139,3 @@ export class GlobalHooks {
   }
 }
 
-// Export the test with global hooks
-export const test = baseTest.extend<{
-  homePage: HomePage;
-  loginPage: LoginPage;
-  productPage: ProductPage;
-  cartPage: CartPage;
-  testData: any;
-}>({
-  homePage: async ({ page }: { page: any }, use: (homePage: HomePage) => Promise<void>) => {
-    const { homePage } = await GlobalHooks.beforeEachTest(page);
-    await use(homePage);
-  },
-
-  loginPage: async ({ page }: { page: any }, use: (loginPage: LoginPage) => Promise<void>) => {
-    const { loginPage } = await GlobalHooks.beforeEachTest(page);
-    await use(loginPage);
-  },
-
-  productPage: async ({ page }: { page: any }, use: (productPage: ProductPage) => Promise<void>) => {
-    const { productPage } = await GlobalHooks.beforeEachTest(page);
-    await use(productPage);
-  },
-
-  cartPage: async ({ page }: { page: any }, use: (cartPage: CartPage) => Promise<void>) => {
-    const { cartPage } = await GlobalHooks.beforeEachTest(page);
-    await use(cartPage);
-  },
-
-  testData: async ({}: {}, use: (testData: any) => Promise<void>) => {
-    await use(globalTestData);
-  },
-});
-
-// Export the test with global hooks and fixtures

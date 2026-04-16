@@ -1,35 +1,113 @@
-import { test as baseTest } from '@playwright/test';
-import { test as globalTest } from './GlobalHooks';
+import { test as baseTest, Page, TestInfo, expect } from '@playwright/test';
+import { HomePage } from '../pages/HomePage';
+import { LoginPage } from '../pages/LoginPage';
+import { ProductPage } from '../pages/ProductPage';
+import { CartPage } from '../pages/CartPage';
+import { RegisterPage } from '../pages/RegisterPage';
+import { CheckoutPage } from '../pages/CheckoutPage';
+import { Logger } from './Logger';
 import { GlobalHooks } from './GlobalHooks';
 
-// Re-export the test with global hooks and fixtures
-export const test = globalTest;
+export type AppFixtures = {
+  pages: {
+    homePage: () => HomePage;
+    loginPage: () => LoginPage;
+    productPage: () => ProductPage;
+    cartPage: () => CartPage;
+    registerPage: () => RegisterPage;
+    checkoutPage: () => CheckoutPage;
+  };
+  homePage: HomePage;
+  loginPage: LoginPage;
+  productPage: ProductPage;
+  cartPage: CartPage;
+  registerPage: RegisterPage;
+  checkoutPage: CheckoutPage;
+  testData: any;
+};
+
+export const test = baseTest.extend<AppFixtures>({
+  pages: async ({ page }, use) => {
+    Logger.info(`🎬 Setting up page factory for test`);
+
+    await page.context().clearCookies();
+    await page.evaluate(() => {
+      localStorage.clear();
+      sessionStorage.clear();
+    });
+
+    const factory = {
+      homePage: () => new HomePage(page),
+      loginPage: () => new LoginPage(page),
+      productPage: () => new ProductPage(page),
+      cartPage: () => new CartPage(page),
+      registerPage: () => new RegisterPage(page),
+      checkoutPage: () => new CheckoutPage(page),
+    };
+
+    await use(factory);
+  },
+
+  homePage: async ({ pages }, use) => {
+    await use(pages.homePage());
+  },
+
+  loginPage: async ({ pages }, use) => {
+    await use(pages.loginPage());
+  },
+
+  productPage: async ({ pages }, use) => {
+    await use(pages.productPage());
+  },
+
+  cartPage: async ({ pages }, use) => {
+    await use(pages.cartPage());
+  },
+
+  registerPage: async ({ pages }, use) => {
+    await use(pages.registerPage());
+  },
+
+  checkoutPage: async ({ pages }, use) => {
+    await use(pages.checkoutPage());
+  },
+
+  testData: async ({}, use: (testData: any) => Promise<void>) => {
+    await use(GlobalHooks.getGlobalTestData());
+  },
+});
 
 // Global test suite configuration - applies to all test files that import this
 test.describe.configure({
-  mode: 'serial', // Run tests serially for stability
+  mode: 'serial',
   retries: 1,
   timeout: 30000,
 });
 
-// Global suite-level hooks - apply to all test files automatically
-// Note: Global setup/teardown is handled by Playwright's globalSetup/globalTeardown
+// Global setup / teardown hooks
 test.beforeAll(async () => {
-  // Suite-level setup (global setup is already done by Playwright globalSetup)
+  Logger.info('🚀 Global beforeAll: starting suite setup');
+  await GlobalHooks.globalSetup();
+  GlobalHooks.suiteSetup();
 });
 
 test.afterAll(async () => {
-  // Suite-level teardown (global teardown is already done by Playwright globalTeardown)
+  Logger.info('🛑 Global afterAll: completing suite teardown');
+  GlobalHooks.suiteTeardown();
+  await GlobalHooks.globalTeardown();
 });
 
-test.beforeEach(async ({ page }: { page: any }) => {
-  // Additional global setup can be added here if needed
-  // The main setup is handled by the fixtures in GlobalHooks
+// Per-test lifecycle hooks
+test.beforeEach(async ({ homePage }, testInfo: TestInfo) => {
+  Logger.info(`🔧 beforeEach: preparing test ${testInfo.title}`);
+
+  // Navigate to home page for each test using the fixture
+  await homePage.navigate();
+  Logger.info('✅ Navigated to home page');
 });
 
-test.afterEach(async ({ page }: { page: any }, testInfo: any) => {
+test.afterEach(async ({ page }, testInfo: TestInfo) => {
   await GlobalHooks.afterEachTest(page, testInfo);
 });
 
-// Export GlobalHooks class for direct access if needed
-export { GlobalHooks };
+export { GlobalHooks, expect };

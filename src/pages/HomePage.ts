@@ -101,4 +101,60 @@ export class HomePage extends BasePage {
     const categories = await this.page.locator(this.categories).allTextContents();
     return categories.map(cat => cat.trim());
   }
+
+  /**
+   * Check if register link is visible
+   */
+  async isRegisterLinkVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.registerLink);
+  }
+
+  /**
+   * Check if login link is visible
+   */
+  async isLoginLinkVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.loginLink);
+  }
+
+  /**
+   * Check if shopping cart link is visible
+   */
+  async isShoppingCartLinkVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.shoppingCartLink);
+  }
+
+  /**
+   * Check if wishlist link is visible
+   */
+  async isWishlistLinkVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.wishlistLink);
+  }
+
+  /**
+   * Check if search input is visible
+   */
+  async isSearchInputVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.searchInput);
+  }
+
+  /**
+   * Get search input value
+   */
+  async getSearchInputValue(): Promise<string> {
+    return await this.page.locator(this.searchInput).inputValue();
+  }
+
+  /**
+   * Clear search input
+   */
+  async clearSearchInput(): Promise<void> {
+    await this.page.locator(this.searchInput).fill('');
+  }
+
+  /**
+   * Get featured products count
+   */
+  async getProductsCount(): Promise<number> {
+    return await this.getFeaturedProductsCount();
+  }
 }

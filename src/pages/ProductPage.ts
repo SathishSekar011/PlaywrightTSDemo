@@ -150,4 +150,70 @@ export class ProductPage extends BasePage {
     Logger.debug(`Product has ${count} images`);
     return count;
   }
+
+  /**
+   * Modify product quantity
+   * @param quantity - New quantity to set
+   */
+  async modifyQuantity(quantity: number): Promise<void> {
+    Logger.info(`Modifying quantity to: ${quantity}`);
+    await this.setQuantity(quantity);
+  }
+
+  /**
+   * Click add to cart button
+   */
+  async clickAddToCartButton(): Promise<void> {
+    Logger.info('Clicking add to cart button');
+    await this.clickElement(this.addToCartButton);
+  }
+
+  /**
+   * Check if add to cart button is visible
+   */
+  async isAddToCartButtonVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.addToCartButton);
+  }
+
+  /**
+   * Check if wishlist button is visible
+   */
+  async isAddToWishlistButtonVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.addToWishlistButton);
+  }
+
+  /**
+   * Check if quantity input is visible
+   */
+  async isQuantityInputVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.quantityInput);
+  }
+
+  /**
+   * Get product title/name as text
+   */
+  async getProductTitle(): Promise<string | null> {
+    return await this.page.locator(this.productName).textContent();
+  }
+
+  /**
+   * Check if product description is visible
+   */
+  async isProductDescriptionVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.productDescription);
+  }
+
+  /**
+   * Check if product specification is visible
+   */
+  async isProductSpecificationVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.productSpecification);
+  }
+
+  /**
+   * Get price text content
+   */
+  async getPriceText(): Promise<string | null> {
+    return await this.page.locator(this.productPrice).textContent();
+  }
 }

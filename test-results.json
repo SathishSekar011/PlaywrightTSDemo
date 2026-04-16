@@ -10,18 +10,14 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {
-      "actualWorkers": 1
-    },
+    "metadata": {},
     "preserveOutput": "always",
     "projects": [
       {
         "outputDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/test-results",
         "repeatEach": 1,
         "retries": 1,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "chromium",
         "name": "chromium",
         "testDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/tests",
@@ -35,9 +31,7 @@
         "outputDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/test-results",
         "repeatEach": 1,
         "retries": 1,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "firefox",
         "name": "firefox",
         "testDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/tests",
@@ -51,9 +45,7 @@
         "outputDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/test-results",
         "repeatEach": 1,
         "retries": 1,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "webkit",
         "name": "webkit",
         "testDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/tests",
@@ -67,9 +59,7 @@
         "outputDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/test-results",
         "repeatEach": 1,
         "retries": 1,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "Mobile Chrome",
         "name": "Mobile Chrome",
         "testDir": "C:/Users/Lenovo/Desktop/TS_Play_Auto/tests",
@@ -107,20 +97,20 @@
   },
   "suites": [
     {
-      "title": "automatic-hooks-demo.spec.ts",
-      "file": "automatic-hooks-demo.spec.ts",
+      "title": "e2e-advanced.spec.ts",
+      "file": "e2e-advanced.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Example: Automatic Global Hooks",
-          "file": "automatic-hooks-demo.spec.ts",
-          "line": 3,
+          "title": "📝 User Registration E2E Tests",
+          "file": "e2e-advanced.spec.ts",
+          "line": 5,
           "column": 6,
           "specs": [
             {
-              "title": "should demonstrate automatic hooks",
+              "title": "E2E: Navigation to registration page from home",
               "ok": true,
               "tags": [],
               "tests": [
@@ -130,46 +120,1233 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 4296,
-                      "errors": [],
-                      "stdout": [
-                        {
-                          "text": "[INFO] 2026-04-13T03:40:07.849Z: 🎬 Starting test: should demonstrate automatic hooks\n"
-                        },
-                        {
-                          "text": "[INFO] 2026-04-13T03:40:07.850Z: Navigating to: https://demo.nopcommerce.com/\n"
-                        },
-                        {
-                          "text": "[INFO] 2026-04-13T03:40:10.922Z: ✅ Navigated to home page\n"
-                        },
-                        {
-                          "text": "[INFO] 2026-04-13T03:40:10.950Z: ✅ Browser state cleared\n"
-                        },
-                        {
-                          "text": "[INFO] 2026-04-13T03:40:11.038Z: ✅ Test passed: should demonstrate automatic hooks\n"
-                        },
-                        {
-                          "text": "[INFO] 2026-04-13T03:40:11.054Z: 🏁 Test completed: should demonstrate automatic hooks\n"
-                        }
-                      ],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-04-13T03:40:06.534Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
-              "id": "0732b330b080bf6de34f-83ce373744b707b14901",
-              "file": "automatic-hooks-demo.spec.ts",
-              "line": 14,
+              "id": "8eb8444eb88e8745dd55-e6d55d5cb117f763dae5",
+              "file": "e2e-advanced.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form displays all required fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-f09170fc2b3b0657e7ae",
+              "file": "e2e-advanced.spec.ts",
+              "line": 38,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - empty fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-543a9d556d90b4adb65e",
+              "file": "e2e-advanced.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - password mismatch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-754c8a59403998c53f45",
+              "file": "e2e-advanced.spec.ts",
+              "line": 79,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - invalid email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-580cad07956e4096ade3",
+              "file": "e2e-advanced.spec.ts",
+              "line": 112,
+              "column": 7
+            },
+            {
+              "title": "E2E: Navigation to registration page from home",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-864f259516e27cbd466d",
+              "file": "e2e-advanced.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form displays all required fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-b19d5e2199c12e0af7d8",
+              "file": "e2e-advanced.spec.ts",
+              "line": 38,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - empty fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-d159d6f353b779c3cb62",
+              "file": "e2e-advanced.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - password mismatch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-484b809820a32360079d",
+              "file": "e2e-advanced.spec.ts",
+              "line": 79,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - invalid email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-041b7f06ff4add076e80",
+              "file": "e2e-advanced.spec.ts",
+              "line": 112,
+              "column": 7
+            },
+            {
+              "title": "E2E: Navigation to registration page from home",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3676f267518363c450b4",
+              "file": "e2e-advanced.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form displays all required fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-726377dcb64f1436498f",
+              "file": "e2e-advanced.spec.ts",
+              "line": 38,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - empty fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-4201b2393a23ecb466e0",
+              "file": "e2e-advanced.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - password mismatch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-6b67568d4c607bcbb52e",
+              "file": "e2e-advanced.spec.ts",
+              "line": 79,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - invalid email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-bb06d1886a61e13c8a82",
+              "file": "e2e-advanced.spec.ts",
+              "line": 112,
+              "column": 7
+            },
+            {
+              "title": "E2E: Navigation to registration page from home",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-21bcad55fafa30025570",
+              "file": "e2e-advanced.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form displays all required fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-259045ea7e03eaf8fb9c",
+              "file": "e2e-advanced.spec.ts",
+              "line": 38,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - empty fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-b96b7ae245fd6c41e22e",
+              "file": "e2e-advanced.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - password mismatch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-89016f0c8ef579384114",
+              "file": "e2e-advanced.spec.ts",
+              "line": 79,
+              "column": 7
+            },
+            {
+              "title": "E2E: Registration form validation - invalid email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-25be0bf53a50a62d7624",
+              "file": "e2e-advanced.spec.ts",
+              "line": 112,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "🎯 Search & Filter E2E Tests",
+          "file": "e2e-advanced.spec.ts",
+          "line": 143,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E: Advanced search with multiple results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-65726d48303652dce533",
+              "file": "e2e-advanced.spec.ts",
+              "line": 144,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search term persistence in search box",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-65f4a5deee2b472329de",
+              "file": "e2e-advanced.spec.ts",
+              "line": 168,
+              "column": 7
+            },
+            {
+              "title": "E2E: Category filtering and product listing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-81aa73f09cdd45100f2b",
+              "file": "e2e-advanced.spec.ts",
+              "line": 189,
+              "column": 7
+            },
+            {
+              "title": "E2E: Sorting products by different criteria",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-95fb7da2af030901d661",
+              "file": "e2e-advanced.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "E2E: Advanced search with multiple results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-eb1a6933366c35485c5e",
+              "file": "e2e-advanced.spec.ts",
+              "line": 144,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search term persistence in search box",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-872d6de2bb653a71f0cd",
+              "file": "e2e-advanced.spec.ts",
+              "line": 168,
+              "column": 7
+            },
+            {
+              "title": "E2E: Category filtering and product listing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3729fd335bb8868cc5ff",
+              "file": "e2e-advanced.spec.ts",
+              "line": 189,
+              "column": 7
+            },
+            {
+              "title": "E2E: Sorting products by different criteria",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3599778fafef2f7f0a33",
+              "file": "e2e-advanced.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "E2E: Advanced search with multiple results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-9ec33135c0cf7eaad2bc",
+              "file": "e2e-advanced.spec.ts",
+              "line": 144,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search term persistence in search box",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-d49190b51b53bced0e3d",
+              "file": "e2e-advanced.spec.ts",
+              "line": 168,
+              "column": 7
+            },
+            {
+              "title": "E2E: Category filtering and product listing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-26727c5a2c5b6762ccb8",
+              "file": "e2e-advanced.spec.ts",
+              "line": 189,
+              "column": 7
+            },
+            {
+              "title": "E2E: Sorting products by different criteria",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-9d99c11fbe05bc779d58",
+              "file": "e2e-advanced.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "E2E: Advanced search with multiple results",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-db1836e4826c08eded07",
+              "file": "e2e-advanced.spec.ts",
+              "line": 144,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search term persistence in search box",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-34a7074cc3e56779cb57",
+              "file": "e2e-advanced.spec.ts",
+              "line": 168,
+              "column": 7
+            },
+            {
+              "title": "E2E: Category filtering and product listing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3a970d39026276dab123",
+              "file": "e2e-advanced.spec.ts",
+              "line": 189,
+              "column": 7
+            },
+            {
+              "title": "E2E: Sorting products by different criteria",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-96908f24a168dcef2060",
+              "file": "e2e-advanced.spec.ts",
+              "line": 217,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "💳 Checkout E2E Tests",
+          "file": "e2e-advanced.spec.ts",
+          "line": 245,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E: Browse to checkout access",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-70358635911758047328",
+              "file": "e2e-advanced.spec.ts",
+              "line": 246,
+              "column": 7
+            },
+            {
+              "title": "E2E: Cart summary displays correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-6812afffba5ed8713e2a",
+              "file": "e2e-advanced.spec.ts",
+              "line": 278,
+              "column": 7
+            },
+            {
+              "title": "E2E: Browse to checkout access",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-0c887dc96032f52ef7b0",
+              "file": "e2e-advanced.spec.ts",
+              "line": 246,
+              "column": 7
+            },
+            {
+              "title": "E2E: Cart summary displays correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-be12ebbfa5e9b7579fa9",
+              "file": "e2e-advanced.spec.ts",
+              "line": 278,
+              "column": 7
+            },
+            {
+              "title": "E2E: Browse to checkout access",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-b2d41339e4e09783f1e4",
+              "file": "e2e-advanced.spec.ts",
+              "line": 246,
+              "column": 7
+            },
+            {
+              "title": "E2E: Cart summary displays correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-a891b14974e0a5469e46",
+              "file": "e2e-advanced.spec.ts",
+              "line": 278,
+              "column": 7
+            },
+            {
+              "title": "E2E: Browse to checkout access",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-6183bb2fdc04afd637dd",
+              "file": "e2e-advanced.spec.ts",
+              "line": 246,
+              "column": 7
+            },
+            {
+              "title": "E2E: Cart summary displays correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-208d780e8736e5673ca6",
+              "file": "e2e-advanced.spec.ts",
+              "line": 278,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "📊 Performance & Load E2E Tests",
+          "file": "e2e-advanced.spec.ts",
+          "line": 308,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E: Homepage load performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-46906c63c9029de23edc",
+              "file": "e2e-advanced.spec.ts",
+              "line": 309,
+              "column": 7
+            },
+            {
+              "title": "E2E: Multiple page navigation performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-e2ba8fbdaed939960403",
+              "file": "e2e-advanced.spec.ts",
+              "line": 338,
+              "column": 7
+            },
+            {
+              "title": "E2E: Homepage load performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-5cf569867ffd07ef492f",
+              "file": "e2e-advanced.spec.ts",
+              "line": 309,
+              "column": 7
+            },
+            {
+              "title": "E2E: Multiple page navigation performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-ced4941f1406b8b62139",
+              "file": "e2e-advanced.spec.ts",
+              "line": 338,
+              "column": 7
+            },
+            {
+              "title": "E2E: Homepage load performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-30a99bf5bbd4cf280e57",
+              "file": "e2e-advanced.spec.ts",
+              "line": 309,
+              "column": 7
+            },
+            {
+              "title": "E2E: Multiple page navigation performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-b8b33bbae1714a197100",
+              "file": "e2e-advanced.spec.ts",
+              "line": 338,
+              "column": 7
+            },
+            {
+              "title": "E2E: Homepage load performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-f99d458e982cddf42636",
+              "file": "e2e-advanced.spec.ts",
+              "line": 309,
+              "column": 7
+            },
+            {
+              "title": "E2E: Multiple page navigation performance",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-a8ae1fc10f02ff94622a",
+              "file": "e2e-advanced.spec.ts",
+              "line": 338,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "📄 CSV Data-Driven E2E Tests",
+          "file": "e2e-advanced.spec.ts",
+          "line": 364,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E: Search products from CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3855c8ebb2c815534505",
+              "file": "e2e-advanced.spec.ts",
+              "line": 365,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search products from CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-06ee11d6ac3ef57f9269",
+              "file": "e2e-advanced.spec.ts",
+              "line": 365,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search products from CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3d23f5e8fb8acc05c58a",
+              "file": "e2e-advanced.spec.ts",
+              "line": 365,
+              "column": 7
+            },
+            {
+              "title": "E2E: Search products from CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-48453b841a731a325c87",
+              "file": "e2e-advanced.spec.ts",
+              "line": 365,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "🚀 Complete E2E User Journey Tests",
+          "file": "e2e-advanced.spec.ts",
+          "line": 399,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E: Complete user registration, login, and order flow with CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-1d3901204e3f6e0844eb",
+              "file": "e2e-advanced.spec.ts",
+              "line": 400,
+              "column": 7
+            },
+            {
+              "title": "E2E: Complete user registration, login, and order flow with CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-3bd59f31cea11ad63659",
+              "file": "e2e-advanced.spec.ts",
+              "line": 400,
+              "column": 7
+            },
+            {
+              "title": "E2E: Complete user registration, login, and order flow with CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-912d1401254984734e57",
+              "file": "e2e-advanced.spec.ts",
+              "line": 400,
+              "column": 7
+            },
+            {
+              "title": "E2E: Complete user registration, login, and order flow with CSV data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome",
+                  "projectName": "Mobile Chrome",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8eb8444eb88e8745dd55-5b66712a153c54a8c0af",
+              "file": "e2e-advanced.spec.ts",
+              "line": 400,
               "column": 7
             }
           ]
@@ -179,10 +1356,10 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-04-13T03:40:03.934Z",
-    "duration": 8652.694000000001,
-    "expected": 1,
-    "skipped": 0,
+    "startTime": "2026-04-16T02:16:22.175Z",
+    "duration": 621.7489999999998,
+    "expected": 0,
+    "skipped": 60,
     "unexpected": 0,
     "flaky": 0
   }

@@ -48,11 +48,27 @@ export class LoginPage extends BasePage {
   }
 
   /**
-   * Click forgot password link
+   * Fill email field
    */
-  async clickForgotPassword(): Promise<void> {
-    Logger.info('Clicking forgot password link');
-    await this.clickElement(this.forgotPasswordLink);
+  async fillEmail(email: string): Promise<void> {
+    Logger.debug(`Filling email: ${email}`);
+    await this.typeText(this.emailInput, email);
+  }
+
+  /**
+   * Fill password field
+   */
+  async fillPassword(password: string): Promise<void> {
+    Logger.debug('Filling password');
+    await this.typeText(this.passwordInput, password);
+  }
+
+  /**
+   * Click login button
+   */
+  async clickLoginButton(): Promise<void> {
+    Logger.info('Clicking login button');
+    await this.clickElement(this.loginButton);
   }
 
   /**
@@ -116,5 +132,75 @@ export class LoginPage extends BasePage {
    */
   async clearPassword(): Promise<void> {
     await this.page.fill(this.passwordInput, '');
+  }
+
+  /**
+   * Click remember me checkbox
+   */
+  async clickRememberMe(): Promise<void> {
+    Logger.info('Clicking remember me checkbox');
+    await this.page.check(this.rememberMeCheckbox);
+  }
+
+  /**
+   * Check if remember me checkbox is visible
+   */
+  async isRememberMeVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.rememberMeCheckbox);
+  }
+
+  /**
+   * Check if forgot password link is visible
+   */
+  async isForgotPasswordVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.forgotPasswordLink);
+  }
+
+  /**
+   * Check if register link is visible
+   */
+  async isRegisterLinkVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.registerLink);
+  }
+
+  /**
+   * Check if email input field is visible
+   */
+  async isEmailFieldVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.emailInput);
+  }
+
+  /**
+   * Check if password input field is visible
+   */
+  async isPasswordFieldVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.passwordInput);
+  }
+
+  /**
+   * Check if login button is visible
+   */
+  async isLoginButtonVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.loginButton);
+  }
+
+  /**
+   * Get password field type
+   */
+  async getPasswordFieldType(): Promise<string | null> {
+    return await this.page.getAttribute(this.passwordInput, 'type');
+  }
+
+  /**
+   * Check if login was successful (not on login page anymore)
+   */
+  async isLoginSuccessful(): Promise<boolean> {
+    try {
+      await this.page.waitForURL('**/login**', { timeout: 5000 });
+      return false; // Still on login page
+    } catch {
+      // URL changed, login successful
+      return !this.page.url().includes('/login');
+    }
   }
 }

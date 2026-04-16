@@ -145,4 +145,68 @@ export class CartPage extends BasePage {
       await this.page.waitForTimeout(500); // Small delay between removals
     }
   }
+
+  /**
+   * Click checkout button
+   */
+  async clickCheckoutButton(): Promise<void> {
+    Logger.info('Clicking checkout button');
+    await this.clickElement(this.checkoutButton);
+  }
+
+  /**
+   * Click continue shopping button
+   */
+  async clickContinueShoppingButton(): Promise<void> {
+    Logger.info('Clicking continue shopping button');
+    await this.clickElement(this.continueShoppingButton);
+  }
+
+  /**
+   * Check if checkout button is visible
+   */
+  async isCheckoutButtonVisible(): Promise<boolean> {
+    return await this.isElementVisible(this.checkoutButton);
+  }
+
+  /**
+   * Check if cart has items
+   */
+  async hasItems(): Promise<boolean> {
+    const itemCount = await this.getCartItemsCount();
+    return itemCount > 0;
+  }
+
+  /**
+   * Get subtotal from cart
+   */
+  async getSubtotal(): Promise<string | null> {
+    return await this.page.locator('text=/subtotal/i').first().textContent();
+  }
+
+  /**
+   * Get shipping cost
+   */
+  async getShippingCost(): Promise<string | null> {
+    return await this.page.locator('text=/shipping/i').first().textContent();
+  }
+
+  /**
+   * Get tax amount
+   */
+  async getTaxAmount(): Promise<string | null> {
+    return await this.page.locator('text=/tax/i').first().textContent();
+  }
+
+  /**
+   * Check if cart table/items are visible
+   */
+  async isCartTableVisible(): Promise<boolean> {
+    try {
+      const visible = await this.page.locator('table, .cart-table').isVisible();
+      return visible;
+    } catch {
+      return false;
+    }
+  }
 }
